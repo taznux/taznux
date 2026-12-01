@@ -18,7 +18,7 @@ Sidney Kimmel Medical College & Comprehensive Cancer Center, Thomas Jefferson Un
 - **[qradiomics](https://github.com/choilab-jefferson/qradiomics)** — Command-line toolkit and library for reproducible IBSI-1 / IBSI-SUV v3.1 radiomics (`pip install qradiomics`) · [Overview](https://qradiomics.com/qradiomics/)
 - **[nexus-lite](https://github.com/choilab-jefferson/nexus.lite)** — Zero-dependency Python file-bus kernel for coordinating CLI coding and research agents (`pip install nexus-lite`) · [Overview](https://qradiomics.com/nexus-lite/)
 - **[loom](https://github.com/choilab-jefferson/nexus.loom)** — Zero-dependency Go sandboxed single-agent CLI with budgets, traces, and `--phi` local-only confinement · [Overview](https://qradiomics.com/loom/)
-- **[medimage](https://github.com/choilab-jefferson/medimage)** — Free 13-chapter Google Colab course in quantitative medical image analysis · [Course](https://qradiomics.com/posts/2026-08-04-introducing-medimage/)
+- **[medimage](https://github.com/choilab-jefferson/medimage)** — Free 13-chapter Google Colab course in quantitative medical image analysis · [Course](https://qradiomics.com/medimage/)
 - **[CIR / CIRDataset](https://github.com/choilab-jefferson/CIR)** — Clinically interpretable lung nodule radiomics (*CMPB* 2021, *MICCAI* 2022)
 
 ## Contact
